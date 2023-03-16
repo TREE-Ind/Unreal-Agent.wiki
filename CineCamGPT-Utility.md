@@ -1,5 +1,5 @@
 Capabilities:
 
-Focal Length
-Aperture
-Focus Distance(Manual)
+* Focal Length
+* Aperture
+* Focus Distance(Manual)
